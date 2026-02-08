@@ -1,3 +1,6 @@
 [submodule "external/raylib"]
 	path = external/raylib
 	url = https://github.com/raysan5/raylib.git
+[submodule "assets"]
+	path = assets
+	url = https://github.com/en-lilla-katt/Annual-Fish-Speaker-Election-Assets.git
